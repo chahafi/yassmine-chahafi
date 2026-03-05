@@ -1,0 +1,47 @@
+@import 'base.css';
+@import 'header.css';
+@import 'container.css';
+@import 'nav.css';
+@import 'header-text.css';
+@import 'buttons.css';
+@import 'modal-early.css';
+@import 'animations.css';
+@import 'modern-enhancements.css';
+@import 'about.css';
+@import 'experience.css';
+@import 'modals.css';
+@import 'experience-responsive.css';
+@import 'projects.css';
+@import 'blog.css';
+@import 'contact.css';
+@import 'sidebars.css';
+@import 'footer.css';
+@import 'responsive.css';
+
+
+/* FORCE CONTENT VISIBLE - TESTING */
+.animate-on-scroll,
+.pop-up,
+.fade-left,
+.fade-right {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
+
+/* Initial hidden state */
+.animate-on-scroll,
+.fade-in,
+.fade-in-delayed {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Active state triggers animation */
+.animate-on-scroll.active,
+.fade-in.active,
+.fade-in-delayed.active {
+  opacity: 1;
+  transform: translateY(0);
+}
