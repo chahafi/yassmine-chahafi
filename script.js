@@ -375,10 +375,10 @@ document.addEventListener('DOMContentLoaded', function() {
   
   // Replace these with your actual image paths:
   const logoSources = [
-    'images/YAZAKI BLANC.png',
-    'images/STELLANTIS BLANC.png',
-    'images/SEGULA BLANC.png',
-    'images/safran BLANC .png'
+    'images/yazaki blanc.png',
+    'images/stellantis blanc.png',
+    'images/segula blanc.png',
+    'images/safran blanc .png'
   ];
 
   const logoStrip = document.getElementById('logoStrip');
